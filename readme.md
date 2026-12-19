@@ -1,6 +1,6 @@
 Qorvex-EventVault — EventHive Database Design & SQL Queries
 
-Relational database schema design, Entity-Relationship Diagram (ERD), and PostgreSQL reporting queries for **EventHive** (Batch 8 · Assignment 3).
+Relational database schema design, Entity-Relationship Diagram (ERD), and PostgreSQL reporting queries for **Qorvex-EventVault**.
 
 ---
 
