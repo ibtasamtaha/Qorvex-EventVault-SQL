@@ -8,6 +8,7 @@ Relational database schema design, Entity-Relationship Diagram (ERD), and Postgr
 
 * **ERD Diagram (DrawSQL):** [View Interactive ERD](https://drawsql.app/teams/ibtasam-taha/diagrams/l2-a3)
 * **SQL Queries File:** [`queries.sql`](./queries.sql)
+* **Viva Q&A Document:** [`viva-answers.md`](./viva-answers.md)
 
 ---
 
