@@ -1,4 +1,4 @@
-Qorvex-EventVault — EventHive Database Design & SQL Queries
+Qorvex-EventVault Database Design & SQL Queries
 
 Relational database schema design, Entity-Relationship Diagram (ERD), and PostgreSQL reporting queries for **Qorvex-EventVault**.
 
